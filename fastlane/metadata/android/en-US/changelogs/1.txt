@@ -1,0 +1,6 @@
+Initial 1.0.0 release:
+- Live camera viewfinder with Harmonic (14-line), Bouleau Complete (16-line), Dynamic Symmetry, and Rabatment armatures
+- Automatic dual-copy capture (clean + armature overlay JPEGs) with preserved EXIF metadata
+- Aspect ratios: 4:3, 3:2, Golden Ratio, Root-2, 16:9, and 1:1
+- Live tonal presets (including B&W Value study), AF/AE focus lock, and f-stop depth-of-field
+- In-app review gallery with zoom/pan, filters, and single/batch delete

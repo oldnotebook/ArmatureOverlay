@@ -1,0 +1,24 @@
+Armature Overlay Camera brings classical geometric composition directly to your live Android camera viewfinder—built for painters, photographers, illustrators, and visual artists.
+
+Every shutter press automatically saves two high-resolution JPEG copies to Pictures/ArmatureOverlay with preserved EXIF metadata:
+• Clean Copy (_clean.jpg): Your framed, color-graded photo without any grid lines.
+• Armature Copy (_armature.jpg): The exact same photo with your active Armature of the Rectangle rendered crisply on top for compositional study and painting reference.
+
+CLASSICAL ARMATURE CONSTRUCTIONS
+• Harmonic Armature (14-Line): Primary diagonals, 8 corner-to-midpoint lines, and central diamond.
+• Complete Armature (Bouleau 16-Line): Adds vertical and horizontal medians per Charles Bouleau's "The Painter's Secret Geometry".
+• Dynamic Symmetry (Reciprocal): Jay Hambidge's main diagonals, 90-degree perpendicular reciprocals, and harmonic Eye axes.
+• Rabatment of the Square: Main diagonals paired with inward-rotated end squares.
+
+PROPORTIONAL ASPECT RATIOS
+• Frame directly in 4:3, 3:2, Golden Ratio (1.618), Root-2 (1.414), 16:9, or 1:1 Square with pixel-accurate alignment between preview and saved JPEGs.
+
+PAINTERLY CAMERA & OVERLAY CONTROLS
+• Live Tonal & Value Study: Adjust Brightness, Contrast, Hue/Tone, Exposure (EV), and Compositional Presets (including B&W Value study, Warm, Cool, and Punchy) with a press-and-hold Compare toggle.
+• Custom Overlay Appearance: Full 360-degree Hue picker, Brightness slider, and automatic contrast halo so armature lines stay legible over any scene.
+• Hardware AF/AE Focus Lock & Optical f-Stop Bokeh: Tap or long-press to lock focus, and preview smooth depth-of-field falloff from f/1.4 to f/16.
+• Built-In Dual Review Gallery: Filter between All, Armature, and Clean photos, pinch-to-zoom, share pairs, open in your system gallery, or batch-delete unwanted shots.
+
+PRIVACY & OPEN SOURCE
+• 100% Free and Open Source Software (MIT License).
+• No ads, no analytics, no internet permission, and no cloud uploads—all photos stay on your device.
