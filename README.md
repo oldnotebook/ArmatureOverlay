@@ -9,6 +9,19 @@ Both photos are saved to `Pictures/ArmatureOverlay` in `MediaStore` with preserv
 
 ---
 
+## Why Use Geometric Armatures?
+
+Most cameras only offer a generic 3×3 Rule-of-Thirds grid, which ignores angles and treats every aspect ratio identically. For centuries, painters, draftspeople, and photographers—studied in classics like Charles Bouleau's *The Painter's Secret Geometry* and Jay Hambidge's *Dynamic Symmetry*—have used the **internal geometry of the rectangle itself** to organize visual space:
+
+- **Visual Rhythm & Directional Flow ("Gamut"):** Diagonal and reciprocal lines give you natural angles to align horizons, architectural perspective, tree limbs, cast shadows, or the gesture of a figure—guiding the viewer's eye through the frame with intentional movement rather than static boxes.
+- **Harmonic Proportions matched to Your Canvas:** Because the lines spring directly from the corners and midpoints of your chosen frame (`4:3`, `3:2`, Golden Ratio `1.618`, Root-2 `1.414`, `16:9`, or `1:1`), every intersection automatically produces organic subdivisions (halves, thirds, quarters, and golden sections) tailored to the exact proportions of the canvas, panel, or print you plan to work on.
+- **A Digital Viewfinder & "Claude Glass" in the Field:** Pairing live armatures with the **B&W Value** preset and optical **f-stop depth-of-field** lets plein-air painters, illustrators, and photographers test compositions on location, squint down complex scenes into big light-and-shadow masses, and lock focus on the true center of interest.
+- **Seamless Studio Transfer (Why Dual Capture Matters):**
+  - Use the **`_armature.jpg`** copy to lightly pencil the matching geometric grid onto your physical canvas, panel, or sketchbook and place major landmarks accurately without tedious grid-squaring.
+  - Keep the **`_clean.jpg`** copy side-by-side to judge subtle color, atmosphere, and edge quality unobstructed—or share it directly as a finished photograph.
+
+---
+
 ## Features
 
 - **Exact Preview-to-Photo Alignment:** A single pure-Kotlin geometry engine (`ArmatureGeometry`) drives both the live Compose `Canvas` overlay and the `android.graphics.Canvas` JPEG renderer over the identically framed rectangle (`4:3`, `3:2`, `φ` Golden `1.618`, `√2` Root-2, `16:9`, and `1:1`).
